@@ -1,2 +1,2 @@
 # portifolio-ic
-Portifólio Profissional para a cadeira de Introdução à Computação
+Portfólio Profissional para a cadeira de Introdução à Computação
