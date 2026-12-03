@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Sedgwick+Ave&display=swap');
+
+body {
+  font-family: "Sedgwick Ave", cursive;
+  margin: 0;
+  padding: 32px;
+  box-sizing: border-box;
+  min-height: 100dvh;
+  background: #a50c0f url("../../../img/xadrez-tile.svg") 0 0 / 60px repeat;
+}
+
+.tudo {
+  width: min(100%, 950px);
+  min-height: calc(100dvh - 32px); 
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+  background: #560105;
+  color: #ffdaab;
+  box-shadow: 0 0px 40px rgba(0, 0, 0, 1);
+}

@@ -4,33 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>portfólio - tarcizo neto</title>
-    <script src="src/src.js"></script>
+    <script src="src/src.js" defer></script>
     <script src="src/musicNotes.js"></script>
+    <script src="src/clickXD.js"></script>
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
     <!-- <div class="wrapper"> -->
         <div class="sombraOverlay"></div>
         <div class="decoOverlay">
-            <img class="star-deco2" src="img/deco/star-walldeco.png" width="200">
-            <img class="star-deco1" src="img/deco/star-walldeco.png" width="412">
-
+            <img class="star-deco2" id="star-eg" src="img/deco/star-walldeco.png" width="200" alt="">
+            <img class="star-deco1" src="img/deco/star-walldeco.png" width="412" alt="">
         </div>
-        <div class="xadrez">
-            
-            <!-- <h1>Tarcizo Neto</h1> -->
 
-            <img class="red-metro" src="img/deco/red-balls-fmetro.png" width="200">
-            <img class="leopard-star1" src="img/deco/star-leopard-blue.png" width="140">
-            <img class="leopard-star2" src="img/deco/star-leopard-blue.png" width="50">
-            <img class="stars-smoool" src="img/deco/stars-various.png" width="100">
+        <div class="xadrez">
+                <span class="titulo">Tarcizo Neto</span>
+            <img class="red-metro" src="img/deco/red-balls-fmetro.png" width="200" alt="">
+            <img class="leopard-star1" src="img/deco/star-leopard-blue.png" width="140" alt="">
+            <img class="leopard-star2" src="img/deco/star-leopard-blue.png" width="50" alt="">
+            <img class="stars-smoool" src="img/deco/stars-various.png" width="100" alt="">
             <div class="quadros">
                 <a class="quadro" href="pages/projetos/projetos.html">
                     <span class="fundo">
-                        <img src="img/molduras/pattern-rednblue-backdrop.png" width="136">
+                        <img src="img/molduras/pattern-rednblue-backdrop.png" width="136" alt="">
                     </span>
                     <img class="moldura" src="img/frame-big.png" width="167">
-                    <img class="frente" id="projetos" src="img/molduras/projetos.png" width="136">
+                    <img class="frente" id="projetos" src="img/molduras/projetos.png" width="136" alt="">
+
+                    <span class="quadroInfo">Projetos</span>
                 </a>
                 
                 <a class="quadro" href="pages/sobremim/sobremim.html">
@@ -39,6 +40,8 @@
                     </span>
                     <img class="moldura" src="img/frame-big.png" width="167">
                     <img class="frente" src="img/molduras/sobremim.png" width="136">
+
+                    <span class="quadroInfo">Sobre mim</span>
                 </a>
                 
                 <a class="quadro" href="pages/hobbies/hobbies.html">
@@ -47,10 +50,20 @@
                     </span>
                     <img class="moldura" src="img/frame-big.png" width="167">
                     <img class="frente" id="hobbies" src="img/molduras/hobbies.png" width="136">
+
+                    <span class="quadroInfo">Hobbies</span>
                 </a>
             </div>
 
         </div>
+
+        <div class="rodameio"></div>
+            <div class="paineis">
+                <div class="painel"></div>
+                <div class="painel"></div>
+                <div class="painel"></div>
+            </div>
+
     <!-- </div> -->
 </body>
 </html>
