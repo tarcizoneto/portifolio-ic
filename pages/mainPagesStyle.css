@@ -14,7 +14,7 @@ body {
 .tudo {
   display: flex;
   flex-direction: column;
-  width: min(100%, 950px);
+  width: min(100%, 920px);
   min-height: calc(100dvh - 32px); 
   margin: 0 auto;
   padding: 32px;
@@ -44,10 +44,28 @@ body {
 }
 
 header {
+  position: relative;
     text-align: center;
 }
 
-p {
+.frenteTextoBG{
+  position: relative;
+  filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, .6));
+  z-index: 1;
+}
+
+.textoBG {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -45px;
+  margin: 0 auto;
+  filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, 1));
+  z-index: 0;
+}
+
+
+p, h2 {
   font-family: "Young Serif", cursive;
   font-size: 20px;
   line-height: 130%;
@@ -70,13 +88,13 @@ strong, b {
 
 footer {
   position: relative;
-  margin: 0 -36px -64px;      /* anula o padding da caixa, para a barra ir de borda a borda */
+  margin: 0 -36px -64px;
   padding: 10px;
   text-align: center;
   background: #000;
 }
 
-footer p li {
+footer p li h1 {
 	margin: 0;
 	padding: 0 0 4px 0;
 	text-transform: lowercase;
@@ -90,18 +108,27 @@ ul {
   margin: 0 auto;
 }
 
-ul, li, a, button {
+ul, li, a, h2, button {
   font-family: "Young Serif", cursive;
 }
 
-footer a {
+h2 {
+  margin-top: -20px;
+  font-size: 14px;
+}
+
+a {
 	color: #ff9436;
+}
+
+i {
+  font-size: 90%;
 }
 
 .decoOverlay {
     position: absolute;
     z-index: 3;
-    top: -120px;
+    top: -100px;
     right: 0px;
     animation: jello-diagonal-2 3.90243902439s both infinite
 }

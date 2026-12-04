@@ -3,7 +3,7 @@
 var sparks=75; // how many sparks per clicksplosion
 var speed=33; // how fast - smaller is faster
 var bangs=5; // how many can be launched simultaneously (note that using too many can slow the script down)
-var colours=new Array('#03f', '#f03', 'rgb(238, 202, 0)', '#93f', '#0cf', 'rgb(100, 0, 0)', 'rgb(42, 0, 125)'); 
+var coresClick=new Array('#03f', '#f03', 'rgb(238, 202, 0)', '#93f', '#0cf', 'rgb(100, 0, 0)', 'rgb(42, 0, 125)'); 
 //                     blue    red     green   purple  cyan    orange  pink
 
 
@@ -45,12 +45,12 @@ function clicksplode() { if (document.getElementById) {
   set_width();
   set_scroll();
   for (i=0; i<bangs; i++) for (j=sparks*i; j<sparks+sparks*i; j++) {
-    stars[j]=createDiv('*', 13);
+    stars[j]=createStarDiv('*', 13);
     document.body.appendChild(stars[j]);
   }
 }}
 
-function createDiv(char, size) {
+function createStarDiv(char, size) {
   var div, sty;
   div=document.createElement('div');
   sty=div.style;
@@ -91,7 +91,7 @@ function eksplode(e) {
   y=(e)?e.pageY:event.y+sdown;
   x=(e)?e.pageX:event.x+sleft;
   N=++count%bangs;
-  M=Math.floor(Math.random()*3*colours.length);
+  M=Math.floor(Math.random()*3*coresClick.length);
   intensity[N]=5+Math.random()*4;
   for (i=N*sparks; i<(N+1)*sparks; i++) {
     Xpos[i]=x;
@@ -100,9 +100,9 @@ function eksplode(e) {
     dX[i]=(Math.random()-0.5)*(intensity[N]-Math.abs(dY[i]))*1.25;
     decay[i]=16+Math.floor(Math.random()*16);
     Z=stars[i].style;
-    if (M<colours.length) Z.color=colours[i%2?count%colours.length:M];
-    else if (M<2*colours.length) Z.color=colours[count%colours.length];
-    else Z.color=colours[i%colours.length];
+    if (M<coresClick.length) Z.color=coresClick[i%2?count%coresClick.length:M];
+    else if (M<2*coresClick.length) Z.color=coresClick[count%coresClick.length];
+    else Z.color=coresClick[i%coresClick.length];
     Z.fontSize='13px';
     Z.visibility='visible';
   }

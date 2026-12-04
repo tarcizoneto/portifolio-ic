@@ -34,7 +34,10 @@ if (typeof('addRVLoadEvent')!='function') function addRVLoadEvent(funky) {
 
 addRVLoadEvent(mwah);
 
-function mwah() { if (document.getElementById) {
+function mwah() {
+    if (window.__notasIniciadas) return;     // evita iniciar duas vezes
+    window.__notasIniciadas = true;
+    if (document.getElementById) {
     var i, heart;
     for (i=0; i<hearts; i++) {
         heart=createDiv("auto", "auto");
