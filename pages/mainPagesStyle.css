@@ -43,6 +43,15 @@ body {
   transform: scale(2);
 }
 
+
+.stamp {
+  transition: transform .05s ease-out
+}
+
+.stamp:hover {
+  transform: scale(1.1);
+}
+
 header {
   position: relative;
     text-align: center;
@@ -64,6 +73,9 @@ header {
   z-index: 0;
 }
 
+.blinkies img {
+    display: block;
+  }
 
 p, h2 {
   font-family: "Young Serif", cursive;
